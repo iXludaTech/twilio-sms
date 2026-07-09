@@ -1,0 +1,13 @@
+Welcome {{name}}!
+
+Thank you for joining {{app_name}}. Your account has been created successfully.
+
+Here are your next steps:
+1. Verify your email address
+2. Complete your profile
+3. Explore our features
+
+If you have any questions, feel free to reach out.
+
+Best regards,
+The {{app_name}} Team
